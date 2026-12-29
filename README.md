@@ -1,3 +1,5 @@
+Last updated: 2026-12-07
+
 # مكتبة pysigma_backend_kusto للغة APL
 
 مكتبة sigma للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `sigma`.
